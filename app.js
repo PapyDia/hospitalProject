@@ -1,7 +1,7 @@
-import exprress from 'express';
+import express from 'express';
 
-const app = exprress();
-app.use(exprress.json());
+const app = express();
+app.use(express.json());
 
 
 
