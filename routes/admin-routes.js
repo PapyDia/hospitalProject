@@ -7,11 +7,11 @@ import {
 } from "../controllers/admin-controllers.js";
 
 
-const router = express.Router();
+const routerAdmin = express.Router();
 
-router.get("/api/admins/", getAllAdmins);
-router.get("/api/admins/:id", getOneAdmin);
-router.post("/api/admins/", addAdmin);
-router.delete("/api/admins/:id", deleteAdmin);
+routerAdmin.get("/api/admins/", getAllAdmins);
+routerAdmin.get("/api/admins/:id", getOneAdmin);
+routerAdmin.post("/api/admins/", addAdmin);
+routerAdmin.delete("/api/admins/:id", deleteAdmin);
 
-export default router;
+export default routerAdmin;

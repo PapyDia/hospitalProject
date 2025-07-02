@@ -4,9 +4,9 @@ import { getOnePatient, getAllPatients, addPatient, modifyPatient, deletePatient
 const router = express.Router();
 
 
-router.get("api/patients/:", getAllPatients);
+router.get("api/patients/", getAllPatients);
 router.get("api/patients/:id", getOnePatient);
-router.post("api/patients", addPatient);
+router.post("api/patients/", addPatient);
 router.put("api/patients/:id", modifyPatient);
 router.delete("api/patients/:id", deletePatient);
 
