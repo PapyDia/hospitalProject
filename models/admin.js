@@ -1,19 +1,26 @@
 import mongoose from "mongoose";
-import UserAuth from "./utilisateur-auth.js";
 
-const adminSchema = UserAuth.discriminator(
-  "Admin",
-  new mongoose.Schema(
-    {
-      niveauAcces: {
+const adminSchema = new mongoose.Schema({
+    nomUtilisateur: {
         type: String,
-        enum: ["super", "standard"],
-        default: "standard",
-      },
+        required: true,
+        unique: true,
     },
-    { collection: "admins" } // Spécifie la collection pour les administrateurs
-  )
-);
-const admin = mongoose.model("Admin", adminSchema);
+    motDePasse: {
+        type: String,
+        required: true,
+    },
+    email: {
+        type: String,
+        required: true,
+        unique: true,
+    },
+    telephone: {
+        type: String,
+        required: true,
+    },
 
-export default admin;
+});
+
+const Admin = mongoose.model("Admin", adminSchema);
+export default Admin;

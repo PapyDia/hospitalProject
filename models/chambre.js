@@ -7,5 +7,5 @@ const chambreSchema = mongoose.Schema({
   occupation: { type: Boolean, default: false },
 });
 
-const chambre = mongoose.model("Chambre", chambreSchema);
-export default chambre;
+const Chambre = mongoose.model("Chambre", chambreSchema);
+export default Chambre;

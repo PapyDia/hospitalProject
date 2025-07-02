@@ -30,8 +30,8 @@ const hospitalisationSchema = new mongoose.Schema({
   },
 });
 
-const hospitalisation = mongoose.model(
+const Fospitalisation = mongoose.model(
   "Hospitalisation",
   hospitalisationSchema
 );
-export default hospitalisation;
+export default Fospitalisation;

@@ -1,33 +1,36 @@
 import mongoose from "mongoose";
-import UserAuth from "./utilisateur-auth.js";
 
-const medecinSchema = UserAuth.discriminator(
-  "medecin",
-  new mongoose.Schema({
-    specialite: {
-      type: String,
-      required: true,
-      enum: [
-        "médecine générale",
-        "cardiologie",
-        "dermatologie",
-        "gastro-entérologie",
-        "neurologie",
-        "pédiatrie",
-        "psychiatrie",
-        "radiologie",
-        "chirurgie",
-        "autre",
-      ],
-    },
-    planningId: {
-      type: mongoose.Schema.Types.ObjectId,
-      ref: "Planning",
-      required: true,
-    },
-  })
-);
+const medecinSchema = new mongoose.Schema({
+  nom: {
+    type: String,
+    required: true,
+  },
+  prenom: {
+    type: String,
+    required: true,
+  },
+  email: {
+    type: String,
+    required: true,
+    unique: true,
+  },
+  telephone: {
+    type: String,
+    required: true,
+  },
+  motDePasse: {
+    type: String,
+    required: true,
+  },
+  role: {
+    type: String,
+    required: true,
+  },
+  specialite: {
+    type: String,
+    required: true,
+  },
+});
 
-const medecin = mongoose.model("Medecin", medecinSchema);
-
-export default medecin;
+const Medecin = mongoose.model("Medecin", medecinSchema);
+export default Medecin;

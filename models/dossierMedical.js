@@ -21,5 +21,5 @@ const dossierSchema = new mongoose.Schema({
   },
 });
 
-const dossierMedical = mongoose.model("DossierMedical", dossierSchema);
-export default dossierMedical;
+const DossierMedical = mongoose.model("DossierMedical", dossierSchema);
+export default DossierMedical;

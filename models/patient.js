@@ -10,5 +10,5 @@ const patientSchema = new mongoose.Schema({
   histoConsultations: [],
 });
 
-const patient = mongoose.model("Patient", patientSchema);
-export default patient;
+const Patient = mongoose.model("Patient", patientSchema);
+export default Patient;

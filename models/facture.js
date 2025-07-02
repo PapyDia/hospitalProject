@@ -12,5 +12,5 @@ const factureSchema = new mongoose.Schema({
     }
 
 });
-const facture = mongoose.model("Facture", factureSchema);
-export default facture;
+const Facture = mongoose.model("Facture", factureSchema);
+export default Facture;

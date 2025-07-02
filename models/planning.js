@@ -25,5 +25,5 @@ const planningSchema = new mongoose.Schema({
   },
 });
 
-const planning = mongoose.model("Planning", planningSchema);
-export default planning;
+const Planning = mongoose.model("Planning", planningSchema);
+export default Planning;

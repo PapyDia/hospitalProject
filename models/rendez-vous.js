@@ -25,5 +25,5 @@ const RVSchema = new mongoose.Schema({
   },
 });
 
-const rendezVous = mongoose.model("RendezVous", RVSchema);
-export default rendezVous;
+const RendezVous = mongoose.model("RendezVous", RVSchema);
+export default RendezVous;

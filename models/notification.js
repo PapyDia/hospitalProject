@@ -24,3 +24,6 @@ const notificationSchema = new mongoose.Schema({
     required: true,
   },
 });
+
+const Notification = mongoose.model("Notification", notificationSchema);
+export default Notification;
