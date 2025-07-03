@@ -1,12 +1,12 @@
 import mongoose from "mongoose";
 
 const dossierSchema = new mongoose.Schema({
-  patientId: {
+  patient: {
     type: mongoose.Schema.Types.ObjectId,
     ref: "Patient",
     required: true,
   },
-  medecinId: {
+  medecin: {
     type: mongoose.Schema.Types.ObjectId,
     ref: "Medecin",
     required: true,
@@ -17,7 +17,7 @@ const dossierSchema = new mongoose.Schema({
   },
   dateCreation: {
     type: Date,
-    default: Date.now,
+    default: Date.now(),
   },
 });
 

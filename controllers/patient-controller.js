@@ -38,7 +38,7 @@ export const addPatient = (req, res) => {
   const newPatient = new Patient({
     nom: req.body.nom,
     prenom: req.body.prenom,
-    dateNaissance: req.body.dateNaissance,
+    aga: req.body.age,
     address: req.body.address,
     telephone: req.body.telephone,
     email: req.body.email,
