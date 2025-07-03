@@ -42,7 +42,7 @@ export const getOneDossierMedical = (req, res) => {
 
 export const createDossierMedical = (req, res) => {
   const newDossier = new DossierMedical({
-    patient: req.body.patientI,
+    patient: req.body.patient,
     medecin: req.body.medecin,
     numeroDossier: req.body.numeroDossier,
     dateCreation: Date.now(),
