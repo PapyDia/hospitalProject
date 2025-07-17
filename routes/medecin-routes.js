@@ -16,4 +16,4 @@ router.post("/api/medecins/", addMedecin);
 router.put("/api/medecins/:id", updateMedecin);
 router.delete("/api/medecins/:id", deleteMedecin);
 
-export default router;
+export default router; 

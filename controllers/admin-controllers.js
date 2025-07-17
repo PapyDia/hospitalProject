@@ -32,10 +32,10 @@ export const getAllAdmins = (req, res) => {
 
 export const addAdmin = (req, res) => {
   const newAdmin = new Admin({
-    nom: req.body.nom,
-    prenom: req.body.prenom,
+    nomUtilisateur: req.body.nomUtilisateur,
+    motDePasse: req.body.motDePasse,
     email: req.body.email,
-    password: req.body.password,
+    telephone: req.body.telephone,
   });
 
   newAdmin

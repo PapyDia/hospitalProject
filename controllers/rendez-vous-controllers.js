@@ -37,7 +37,7 @@ export const addRendezVous = (req, res) => {
         heure: req.body.heure,
         patient: req.body.patient,
         medecin: req.body.medecin,
-        description: req.body.description
+        notificationEnvoyee: req.body.notificationEnvoyee 
     });
 
     newRendezVous

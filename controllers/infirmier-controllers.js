@@ -3,7 +3,7 @@ import Infirmier from "../models/infirmier.js";
 export function getAllInfirmiers(req, res) {
   Infirmier.find()
     .then(function (infirmier) {
-      res.status(200).json({ message: "voici tous les infirmiers" }, infirmier);
+      res.status(200).json({ message: "voici tous les infirmiers", infirmier });
     })
     .catch(function (err) {
       res.status(500).json({ message: "Aucun infirmier touvé" }, err.message);
@@ -22,14 +22,16 @@ export function getOneInfirmier(req, res) {
       res.status(200).json({ message: "Infirmé trouvé" });
     })
     .catch(function (err) {
-      res.status(500).json();
+      res.status(500).json("Erreur lors de la récupération de l'infirmier", {
+        message: err.message,
+      });
     });
 }
 
 export function addInfirmier(req, res) {
   const newInfirmier = new Infirmier({
     nom: req.body.nom,
-    prenom: req.body.prenomnom,
+    prenom: req.body.prenom,
     email: req.body.email,
     telephone: req.body.telephone,
     motDePasse: req.body.motDePasse,
@@ -55,7 +57,7 @@ export function modifyInfirmier(req, res) {
       if (!foundInfirmier) {
         return res.status(404).json({ message: "Infirmier non trouvé !" });
       }
-      res.status(200).json({ message: "Infirmier trouvé" });
+      res.status(200).json({ message: "Infirmier trouvé", infirmier: foundInfirmier });
     })
     .catch(function (err) {
       res.status(500).json({ message: err.message });

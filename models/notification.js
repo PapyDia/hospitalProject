@@ -3,7 +3,7 @@ import mongoose from "mongoose";
 const notificationSchema = new mongoose.Schema({
   destinataireId: {
     type: mongoose.Schema.Types.ObjectId,
-    ref: "UserAuth",
+    ref: "Patient" || "Medecin" || "Infirmier",
     required: true,
   },
   date: {

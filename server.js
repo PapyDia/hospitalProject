@@ -8,6 +8,7 @@ import planningRoutes from "./routes/planning-routes.js";
 import rendezVousRoutes from "./routes/rendez-vous-routes.js";
 import dossierMedicalRoutes from "./routes/dossier-medical-routes.js";
 import factureRoutes from "./routes/facture-routes.js";
+import authRoutes from "./routes/auth.js";
 
 const PORT = process.env.PORT || 3000;
 
@@ -24,6 +25,7 @@ app.use("/", planningRoutes);
 app.use("/", rendezVousRoutes);
 app.use("/", dossierMedicalRoutes);
 app.use("/", factureRoutes);
+app.use("/", authRoutes);
 
 app.listen(PORT, () => {
   console.log(`Server is running on http://localhost:${PORT}`);

@@ -1,4 +1,4 @@
-import DossierMedical from "../models/dossierMedical";
+import DossierMedical from "../models/dossierMedical.js";
 
 export const getAllDossiersMedical = (req, res) => {
   DossierMedical.find()

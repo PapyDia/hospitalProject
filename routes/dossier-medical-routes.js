@@ -8,3 +8,5 @@ router.get("/api/dossiers-medical/:numeroDossier", getOneDossierMedical);
 router.post("/api/dossiers-medical", createDossierMedical);
 router.put("/api/dossiers-medical/:id", updateDossierMedical);
 router.delete("/api/dossiers-medical/:id", deleteDossierMedical);
+
+export default router;

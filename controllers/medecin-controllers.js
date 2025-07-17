@@ -37,9 +37,11 @@ export const addMedecin = (req, res) => {
   const newMedecin = new Medecin({
     nom: req.body.nom,
     prenom: req.body.prenom,
-    specialite: req.body.specialite,
     telephone: req.body.telephone,
     email: req.body.email,
+    motDePasse: req.body.motDePasse,
+    specialite: req.body.specialite,
+    role: req.body.role,
   });
 
   newMedecin
