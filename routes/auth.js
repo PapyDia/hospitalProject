@@ -1,9 +1,9 @@
 import express from "express";
-import { createToken, verifyTokenValidity } from "../middlewares/auth.js";
-import { getAllMedecins } from "../controllers/medecin-controllers.js";
+import loggedIn from "../middlewares/login.js";
+import { createToken } from "../middlewares/auth.js";
 
 const router = express.Router();
 
-router.post("/api/login", verifyTokenValidity, createToken, getAllMedecins);
+router.post("/api/login", loggedIn, createToken);
 
 export default router;

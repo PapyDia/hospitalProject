@@ -24,7 +24,7 @@ const medecinSchema = new mongoose.Schema({
   },
   role: {
     type: String,
-    required: true,
+    default: "Medecin"
   },
   specialite: {
     type: String,

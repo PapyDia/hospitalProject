@@ -1,4 +1,5 @@
 import express from "express";
+import { verifyTokenValidity } from "../middlewares/auth.js";
 import {
   getOnePatient,
   getAllPatients,
@@ -6,12 +7,11 @@ import {
   modifyPatient,
   deletePatient,
 } from "../controllers/patient-controller.js";
-import { verifyTokenValidity } from "../middlewares/auth.js";
 
 const router = express.Router();
 
-router.get("/api/patients/", getAllPatients);
-router.get("/api/patients/:id", getOnePatient);
+router.get("/api/patients/", verifyTokenValidity, getAllPatients);
+router.get("/api/patients/:id", verifyTokenValidity, getOnePatient);
 router.post("/api/patients/", verifyTokenValidity, addPatient);
 router.put("/api/patients/:id", verifyTokenValidity, modifyPatient);
 router.delete("/api/patients/:id", verifyTokenValidity, deletePatient);
