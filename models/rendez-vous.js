@@ -2,12 +2,11 @@ import mongoose from "mongoose";
 
 const RVSchema = new mongoose.Schema({
   date: {
-    type: Date,
-    required: true,
+    type: String,
+    required: true
   },
   heure: {
     type: String,
-    required: true,
   },
   medecinId: {
     type: mongoose.Schema.Types.ObjectId,
@@ -20,8 +19,7 @@ const RVSchema = new mongoose.Schema({
     required: true,
   },
   notificationEnvoyee: {
-    type: String,
-    required: true,
+    type: Boolean,
   },
 });
 

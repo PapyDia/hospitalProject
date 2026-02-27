@@ -1,3 +1,7 @@
+import dotenv from "dotenv";
+
+dotenv.config();
+
 import app from "./app.js";
 import adminRoutes from "./routes/admin-routes.js";
 import patientRoutes from "./routes/patient-routes.js";

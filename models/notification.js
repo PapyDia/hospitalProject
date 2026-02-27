@@ -3,8 +3,13 @@ import mongoose from "mongoose";
 const notificationSchema = new mongoose.Schema({
   destinataireId: {
     type: mongoose.Schema.Types.ObjectId,
-    ref: "Patient" || "Medecin" || "Infirmier",
     required: true,
+    refPath: "destinataireModel"
+  },
+  destinataireModel: {
+    type: String,
+    required: true,
+    enum: ["Patient", "Medecin", "Infirmier"],
   },
   date: {
     type: Date,
